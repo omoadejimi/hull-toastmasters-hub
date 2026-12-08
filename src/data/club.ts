@@ -64,6 +64,7 @@ export const MEETING_OVERRIDES: Record<
     start: "18:45",
     spaces: 20,
   },
+  "2026-12-22": { cancelled: true },
 };
 
 /** Extra one-off events that are not part of the regular schedule. */
